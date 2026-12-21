@@ -2,6 +2,7 @@
 .obsidian/
 .DS_Store
 .screenshot/
+.webllm/
 
 # 系统文件
 Thumbs.db
